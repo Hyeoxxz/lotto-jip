@@ -1,11 +1,33 @@
 {
-  "updatedAt": "2026-12-04 20:09",
-  "date": "2026-12-04",
-  "autoSummary": "2026년 12월 04일 주요 경제 뉴스 10건. 호재 2 · 리스크 4 · 중립 4",
-  "trendNote": "'코스피·코스닥, 내림세로 장 마감' 이슈가 2026-10-31부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
+  "updatedAt": "2026-12-05 12:43",
+  "date": "2026-12-05",
+  "autoSummary": "2026년 12월 05일 주요 경제 뉴스 10건. 호재 3 · 리스크 3 · 중립 4",
+  "trendNote": "'[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'' 이슈가 2026-12-04부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
   "news": [
     {
-      "time": "20:09",
+      "time": "12:43",
+      "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
+      "source": "히트뉴스",
+      "tag": "시장",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
+      "relatedNews": [
+        {
+          "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
+          "date": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
+          "score": 1.0
+        },
+        {
+          "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
+          "date": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "time": "12:43",
       "title": "코스피·코스닥, 내림세로 장 마감",
       "source": "한강타임즈",
       "tag": "시장",
@@ -27,45 +49,7 @@
       ]
     },
     {
-      "time": "20:09",
-      "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
-      "source": "히트뉴스",
-      "tag": "시장",
-      "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
-      "relatedNews": [
-        {
-          "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
-          "date": "2026-12-04",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
-          "score": 1.0
-        }
-      ]
-    },
-    {
-      "time": "20:09",
-      "title": "국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카",
-      "source": "프리진경제",
-      "tag": "시장",
-      "impact": "리스크",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5",
-      "relatedNews": [
-        {
-          "title": "반도체 투매에 국내 증시 '패닉'…코스피·코스닥 동반 매도 사이드카",
-          "date": "2026-11-06",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xVzlXT2ZzYTFLcG9ITE9KSDlNS0tuVXNYU2lVRjNIeUtQYmNHQ2VXcF8zS3c4N3VPTHJHV0xlczhja2lhQ3JIdmk1ME1ESzZUWUlOM3I5OUZlRU50YUJHcTBQSUtmb0RaemlfUjAzRnTSAXRBVV95cUxNQnBLY1lDdmJzMnNUQjRCWWtxRFczVzlGeEVuLWRoUFZfaW8yc0VCcXpRRy1WYnFmRWhxMWdueU0wNk5Cc210LUd5QnI4LVV1dGVfODFEd21vWG5LYkZHTEhzRlFQQ2dIc0VfS0J6RUJHaGg5eQ?oc=5",
-          "score": 0.473
-        },
-        {
-          "title": "반도체 투매에 국내 증시 '패닉'…코스피·코스닥 동반 매도 사이드카",
-          "date": "2026-11-07",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xVzlXT2ZzYTFLcG9ITE9KSDlNS0tuVXNYU2lVRjNIeUtQYmNHQ2VXcF8zS3c4N3VPTHJHV0xlczhja2lhQ3JIdmk1ME1ESzZUWUlOM3I5OUZlRU50YUJHcTBQSUtmb0RaemlfUjAzRnTSAXRBVV95cUxNQnBLY1lDdmJzMnNUQjRCWWtxRFczVzlGeEVuLWRoUFZfaW8yc0VCcXpRRy1WYnFmRWhxMWdueU0wNk5Cc210LUd5QnI4LVV1dGVfODFEd21vWG5LYkZHTEhzRlFQQ2dIc0VfS0J6RUJHaGg5eQ?oc=5",
-          "score": 0.473
-        }
-      ]
-    },
-    {
-      "time": "20:09",
+      "time": "12:43",
       "title": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓",
       "source": "뉴스핌",
       "tag": "시장",
@@ -73,98 +57,107 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
       "relatedNews": [
         {
+          "title": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓",
+          "date": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
+          "score": 1.0
+        },
+        {
           "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
           "date": "2026-12-01",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JRzFHNVRFSDdrdGJ3WW4wWGRFTEZiRnZldFFlcUpVd0VLUXMyYmdhWkpsY2RUUUM4cjJrUDdMMjZDRm44aGJVeXA2UWNhd0szNTU2NG9aNkk0NVhy?oc=5",
-          "score": 0.307
-        },
-        {
-          "title": "[마감시황] 코스피 3.73% 급락해 5550선…코스닥도 3%대 하락",
-          "date": "2026-10-21",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zM2hjM09pWXJWOG9LdDBMR0NwU2tmbkRIR0xrUmFBMG5lOWhBMkpqaFZWYW44aVJEVDFYMUZtcmR5c1dOVXNZakxDX29sOGNKTXl6Z0NGWjFtcU0z?oc=5",
-          "score": 0.303
+          "score": 0.31
         }
       ]
     },
     {
-      "time": "20:09",
-      "title": "국고채 금리 하락 전환…코스피 급락속 위험회피",
+      "time": "12:43",
+      "title": "[장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동",
       "source": "한국경제",
-      "tag": "정책",
+      "tag": "시장",
       "impact": "리스크",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0MEN4V0drdU5QWnRIQ0dMS2FDRm5MS1dZTFozYV9xTi1ad203RjJ5Zlo2aHhfLWhzWHZxYXhjUk9TeGdTbWUtTWhfU3RKdVdGMDlSMlBOWUtnZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR1d5bmVLU3ZrRUU1R3l2bjBhT1BZU0xPellqYlJvNS02QTNvaFVrdHB6Y0xhRVU4TzlwYXMwWTlqZlFmQTQzY3ZzaHVUandhaF96VE9fOXF3UQ?oc=5",
       "relatedNews": []
     },
     {
-      "time": "20:09",
-      "title": "\"FOMC 금리 인상은 선반영…관건은 내년 점도표\"-IBK",
-      "source": "한국경제",
-      "tag": "정책",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pWkFmLTcxQmIwbC1LU29NRzBjUW5ISnBhVEUzTVF5U3I5TkdFSlp1TzBzc0kxRjJzdDhfZ01ZNVlIQVdzNzB1S0VMVUkxOTlGZGlGUGxsSW43Zw?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "20:09",
-      "title": "'친기업' 대선주자 떠오르자…佛 국채금리, 3개월내 최저",
-      "source": "한국경제",
-      "tag": "기업",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ySnJXeDVvalQxeDlSamxOelAtc3EtRnRPUVZPWnJLSmZ5b0ZsRlVBdVc1UWZ3R3VHMmdiREpkNmdQcnlwdzdZRUpPeUZDQ1J3RUFueWdPUkFxUQ?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "20:09",
-      "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
+      "time": "12:43",
+      "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
       "source": "한국경제",
       "tag": "글로벌",
       "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xeXY1aTAzSFFocEdJWV9qQ2xNZjg3SlFZSVlqZUt5SnVkX2Ewc2p5TFhFZkx3UmNGNVR6YmxQVTRlTHQyRmR2c2VVY3dRNWFfRnZaQi1jZEgxQQ?oc=5",
       "relatedNews": [
         {
-          "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
-          "date": "2026-12-03",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
-          "score": 1.0
+          "title": "美 금리 결정에 구글·아마존·삼전닉스 실적까지...코스피 운명가를 슈퍼위크[다음주 변수 미리보기]",
+          "date": "2026-10-24",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iV0cxOEYyZGZMc2lmZU5DOUJqQ3FDajBoZWw3d0I1UWhTTzVMOTFoSFZTaDRkbEc2UkJTTEp4VThxaFhpU1U1dnVUNVU5UkVVS1hZWU1CR3FKdw?oc=5",
+          "score": 0.359
         },
         {
-          "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
-          "date": "2026-12-04",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
-          "score": 1.0
+          "title": "美 금리 결정에 구글·아마존·삼전닉스 실적까지...코스피 운명가를 슈퍼위크[다음주 변수 미리보기]",
+          "date": "2026-10-25",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iV0cxOEYyZGZMc2lmZU5DOUJqQ3FDajBoZWw3d0I1UWhTTzVMOTFoSFZTaDRkbEc2UkJTTEp4VThxaFhpU1U1dnVUNVU5UkVVS1hZWU1CR3FKdw?oc=5",
+          "score": 0.359
         }
       ]
     },
     {
-      "time": "20:09",
-      "title": "삼전닉스 뒤쫓더니 어느새…中 반도체의 '무서운 질주' [테크로그]",
+      "time": "12:43",
+      "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
       "source": "한국경제",
       "tag": "글로벌",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CWk5JY3NzRnVBNjU1R2daZ3FhbW1HOUxET1V1ZlMxdk5TTW9CNFAta2JYbTdsR3VlT0VST0o2a0N3Z3N0OEVpMGFkWEhSYm1NNFhpcVVnOFY5Zw?oc=5",
+      "impact": "리스크",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JVDNDOHNfdUJWeC11cFZpLUpkc3ZNTndDTWVEdjlZaFB6TVk0Y2hTaGl1VGJmSW12eTFKTENBMVdRQjRmeHNLNUV0MFhTbDRvc3hEajU4Ty05dw?oc=5",
       "relatedNews": []
     },
     {
-      "time": "20:09",
-      "title": "[속보]삼성전자·SK하이닉스 6%대 동반 급락 마감",
-      "source": "뉴시스",
+      "time": "12:43",
+      "title": "[다음주 경제] 경상수지 또 역대 최대 기록할까…美 금리 인상에도 촉각",
+      "source": "산경투데이",
+      "tag": "글로벌",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5adnJQSWRIc2tzOFdRM0Y4TUdiR0ZLbWZsYkdrSk0zamExR1FIeTFUMkhudWQyVzFHT1hlSmhDdDMxR0NjN0ZCbkZyODVoYy1QQ0ZMam9Pd1ZMWTdyZmc1Rk5tanZwQVRZb1JYSWxBUFPSAXRBVV95cUxOVTVIamxzeVJFMGhDT2g5ZG5vRmtXMGg0LTlheElNckg2a2prOWdHc0E2ZFdEN2g5VVU5U3FWN2RyTlllM1FoLWFjOEdabW5kRzFvNlMyRGJOQ05hOEMxTVg4UjJ4YzF2UlNxdm9uRnJlM1hjUg?oc=5",
+      "relatedNews": []
+    },
+    {
+      "time": "12:43",
+      "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+      "source": "한국경제",
+      "tag": "글로벌",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb1Z1RFo2b2k4eDZnV0ItTmtiMXZmcXFOSl8zX2ZGYjlTT3N5dU92LUp6Q2VZZXFGanJ3ZmQ5R1JQOElZOGRfNHotcWtFR2hvVHY5b2FJaFFPUQ?oc=5",
+      "relatedNews": []
+    },
+    {
+      "time": "12:43",
+      "title": "삼성전자·SK하이닉스 주주들 '주목'…1년 만에 또 '슈퍼사이클' 전조 포착",
+      "source": "파이낸셜뉴스",
       "tag": "기업",
-      "impact": "리스크",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUnFyLWRJSVBjVlNXSHhsV1NvWE1yT25RU2pidm5QN1RHWnh3dVhIUC1UYzRHY2dQMmJJMnZtZm1HbUF0ZGd3d0o2YnR6ZVJKbVRibnlzbExtYzNIcWRNNtIBeEFVX3lxTE5ySGx0QkJaUm9jaVR1dEI4VzhXbUlDSC1KZFk5U3VCSTdvZ3BIenZoV1FjLUhqc0NaWjdZT2I4T0FHSTJqYXJVdXpfb3ZTemJHLWg1eEQxV0hTcTRhQVA3UmE4UG9BZEJJRlVmRlViUHNENHpSa25Ibw?oc=5",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyQU5HOENpME9rTWR0NFNlS3BxVFVnbmZIYkdYckQxRzhYZ3h0OFFrRTNhZTBNeGJxeU8wcUl2S0JQTVhjOVVqUlQtV0pOZmhFTEFrb3Q5eXZKUQ?oc=5",
       "relatedNews": [
         {
-          "title": "[속보]삼성전자 3%·SK하이닉스 5%대 급등…'130만닉스' 재탈환",
-          "date": "2026-12-01",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BNWZSVDJod3lnVzFCcUY3T1ZXSC1sWWMySThHcHV5RFowSW9fT1JoVUdYYi01RW9iMFluaWQwaFk5Z1RiQ2V3bnVDU3otZ3p0N1dFcy1iMHlndi05aGl2Z9IBeEFVX3lxTE53bVNYbVgwci0tdjZCdWhBZUIwdmdYcjB1NnhOdHh5aklRVWUtb3hhV3FoLVFrbU1aVkkxUURjd21qU2ZJb1BCN2hXZHVkLThDcTIyWURBXzVyVF83TUVlZmp3NTBUcEpXWEFhR0xoTDJkWS16Q2htYQ?oc=5",
-          "score": 0.375
+          "title": "삼성전자·SK하이닉스 주주들 '주목'…1년 만에 또 '슈퍼사이클' 전조 포착",
+          "date": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyQU5HOENpME9rTWR0NFNlS3BxVFVnbmZIYkdYckQxRzhYZ3h0OFFrRTNhZTBNeGJxeU8wcUl2S0JQTVhjOVVqUlQtV0pOZmhFTEFrb3Q5eXZKUQ?oc=5",
+          "score": 1.0
         },
         {
-          "title": "[속보] 코스피 `멸망의 날`? 삼성전자·SK하이닉스 장중 동반 마이너스 10%대 터치",
-          "date": "2026-11-26",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80RHBlS0JfMlo2b1Z4ZWgtVkJLc1BUQzZVdkZDdTJmM0N2NFVuU1BGTXJfZ05lYlIzU0pIeHVCQkRZemxMRThZNEdpSFBRQzZLUG5PQmlFRzB0WHVTZ1dua3p3?oc=5",
-          "score": 0.342
+          "title": "삼성전자·SK하이닉스 영업이익 180조 전망...주주환원책 '주목'",
+          "date": "2026-10-27",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeW9tVHVuLWxYSmRya1d4Z2tYS2VjYmdVODJlZ1lYWmdoNm8teXQtNkJVWG1kQ0V2cXFaSkp4QV8xVXZxbVdqZGI3dWlxeVJ5cmxqYzBaN2xQbnNjeFdsNEE0Um9ZWFVCMFRVck4xTDcyMkY0a2hjUFF3UW9tR013N015QXFVYlpjMTZ5Mw?oc=5",
+          "score": 0.254
         }
       ]
+    },
+    {
+      "time": "12:43",
+      "title": "\"최소 2028년까지 공급 부족…삼성전자·SK하이닉스, 상반기까지 우상향\"",
+      "source": "뉴시스",
+      "tag": "기업",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04MHJRa0Z5U1JpUzV4NE95SnFOYTdJa3ZtRk1wVGZTVkVYVk5vZm5NcmlTS0N3bGRQeXFJUFVvdGx3dmhWeExpTHRmS1Atcy1aWnE0OW9nM1ZyOHJNVEtvZ9IBeEFVX3lxTE05cmRLUGN1VkFIMEczSTNwd3JEUFU2YndvX1E0QlpkckszODEtS3pNY3Bna0dFekpyV0M4VnVzUXA5WmdveUcwSGJUMkhCY1k4MUdNVEF2WXk0RmQyaGw5RGRBeUUtd2dleVVHNFlzMENjaElKYmdFeQ?oc=5",
+      "relatedNews": []
     }
   ],
   "aiSummary": null
