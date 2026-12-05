@@ -1,111 +1,5 @@
 [
   {
-    "time": "09:42",
-    "title": "삼성전자·SK하이닉스 저격한 머스크…\"마이크론 메모리 가격만 적당\"",
-    "source": "연합인포맥스",
-    "tag": "기업",
-    "impact": "중립",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yZGJLcmVJVHJyRnpWVlAycWc2RkF3dklKV0diUXhJN1N0TFh6Wi16Qm5hSG1tUXlnZ0VZeE40c2dUalE4dWliendrMEo4WV9BN0wxTmVCbk9CQWpKSmZTWkxFcXNPdjZNWGhJNDIxNnU?oc=5",
-    "relatedNews": [],
-    "date": "2026-10-15"
-  },
-  {
-    "time": "09:42",
-    "title": "\"삼성전자 7만원, 하이닉스 20만원\"…반도체주 전망에 무슨 일이",
-    "source": "파이낸셜뉴스",
-    "tag": "기업",
-    "impact": "중립",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWdzRkNGNmMXl4OEV1T1JMTU9pRW9jMXV6VlVnbHJxbF9ZQmptMHZfbjlQMFBpdTJHNXNNVHFZRzFKSkN2Y2NXbkxUblVMclVDWjZ2UUFSUHNHZw?oc=5",
-    "relatedNews": [
-      {
-        "title": "\"삼성전자 67만원·SK하이닉스 470만원\"…노무라, 메모리 수요 강세 평가",
-        "date": "2026-09-05",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WU3lmelQxVE5YUEoxSXRDRnBSN09KM25VQkdMZUtZSUI1Rm1qeFJKMXdhRnlwVWs1SkVIRzM0TUhQb25DUmVrQ2h5a2FIWFlkRTFPUng5blFrdw?oc=5",
-        "score": 0.275
-      },
-      {
-        "title": "\"삼성전자 67만원·SK하이닉스 470만원\"…노무라, 메모리 수요 강세 평가",
-        "date": "2026-09-06",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WU3lmelQxVE5YUEoxSXRDRnBSN09KM25VQkdMZUtZSUI1Rm1qeFJKMXdhRnlwVWs1SkVIRzM0TUhQb25DUmVrQ2h5a2FIWFlkRTFPUng5blFrdw?oc=5",
-        "score": 0.275
-      }
-    ],
-    "date": "2026-10-15"
-  },
-  {
-    "time": "09:32",
-    "title": "코스피·코스닥 7%대 동반 폭락‥AI 수익성 우려",
-    "source": "MBC 뉴스",
-    "tag": "시장",
-    "impact": "리스크",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XUGczZHpvZ2NSVThTbWtuTzh5bmtsY25oWmIybzRqcVBYTXpnYW1YcVpUT1RyUkJWeFl4MjJMdU9qSXIzUnBvbHlkQ3hKcUZYVHdaT2FEeDAxQVpjRXNWU1YzM3liLTdBZ2Nia2hZY0ZMX1RwZ0R5T0R30gF6QVVfeXFMTWdKS3ZyQ21DdE5KUXVFMWNsbFdPQzJGV29jRTlWS3VqdTF0YkZLMmc0WEVraC1yOUJsS3hTSlgzQmE0QXJzVmx6R08tNU1TRzJ6R0g4Nk5wWksya1YxcTR1SGhtUXc5bVdUMHlSYS0xN1NramxldXFBa0E?oc=5",
-    "relatedNews": [],
-    "date": "2026-10-16"
-  },
-  {
-    "time": "09:32",
-    "title": "[주식] 코스피·코스닥 나란히 7%대 하락...듀켐바이오 홀로 상한가",
-    "source": "히트뉴스",
-    "tag": "시장",
-    "impact": "리스크",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qUFZCZmZPYzJLQm1wZzJPMV9peXJPLTFDT3ktVkcyX2dOYVhGSGwzaVJCRkxTWklmdkM2TXZaZ2U5alZLY0FrZUJBc1pQeHFZYUJEQjhrZEREMy0yLW1IMnRTS1RNRDN2d1FN?oc=5",
-    "relatedNews": [],
-    "date": "2026-10-16"
-  },
-  {
-    "time": "09:32",
-    "title": "코스피·코스닥 동반 서킷브레이커…미국발 충격에 ‘검은 목요일’",
-    "source": "KBS 뉴스",
-    "tag": "글로벌",
-    "impact": "중립",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZ1hJX0oyd0JodDd2SXAwaVdtSGFJT3B5bU1malpXa2xhRnBsRmVRdFRoN1VoY2hnYlR2LWNhcFpvVWIwMWZUOElIVndsTms1bFF0LVY5dkt5cEk?oc=5",
-    "relatedNews": [],
-    "date": "2026-10-16"
-  },
-  {
-    "time": "09:32",
-    "title": "코스피·코스닥 동반 -7%대 급락",
-    "source": "KB Think",
-    "tag": "시장",
-    "impact": "리스크",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zZW1MbVplbGtCbnRwNTZFSGNlQ1FvN2V6dlBFa0NJbnRuckVyN09oam51cER6cmJsMlBfaTlxTVpEX2Z6ZmpLQ3BQSDZXN2lnVEROa3g1ZDVIZGp0TjhiN2lkXzREMWJReW1YWQ?oc=5",
-    "relatedNews": [
-      {
-        "title": "반도체 주식 약세 여파… 코스피·코스닥 동반 급락",
-        "date": "2026-08-26",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15ZHNLZ2dDWHpfY1ZYNmVNZTJJcEdDNmp1WlJ3cWVxbE9DS1pmVVpRU1k3LVVXOGZ5c0o4cVFRRl84NVNYTElhbTEtaHl6ZTZ6RGVkdWpnRDU2MXRxNEhxbWZXUHZyOHpM?oc=5",
-        "score": 0.394
-      },
-      {
-        "title": "반도체 주식 약세 여파… 코스피·코스닥 동반 급락",
-        "date": "2026-08-27",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15ZHNLZ2dDWHpfY1ZYNmVNZTJJcEdDNmp1WlJ3cWVxbE9DS1pmVVpRU1k3LVVXOGZ5c0o4cVFRRl84NVNYTElhbTEtaHl6ZTZ6RGVkdWpnRDU2MXRxNEhxbWZXUHZyOHpM?oc=5",
-        "score": 0.394
-      }
-    ],
-    "date": "2026-10-16"
-  },
-  {
-    "time": "09:32",
-    "title": "시장금리 상승에…보험주 눈높이 낮추는 증권사들",
-    "source": "한국경제",
-    "tag": "정책",
-    "impact": "호재",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTmllYTNNV3p0Vk1VOEw2UE9qMW5BVEpVTFl0RWcweVpFTUp2OUljRmZCZmhZcDRYTC1iMTA0Y0dzWkZ1N0RkUWtkZVlwdW42Z1p0V2hqRE41Zw?oc=5",
-    "relatedNews": [],
-    "date": "2026-10-16"
-  },
-  {
-    "time": "09:32",
-    "title": "미국 중간선거와 한국 경제",
-    "source": "뉴스비전e",
-    "tag": "글로벌",
-    "impact": "중립",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MYlhXallPRnNnd1Q3cDJfUnNZcl8yeVNsbm85Wm1jdjc1RXlzZDcxWWpOOHlqc0llS3FiYXdyTDR6NzBwTVJhOWNJTkNzVmpETlhiQ2VCZmhGZGxRSW54Wm5fUWh3Zw?oc=5",
-    "relatedNews": [],
-    "date": "2026-10-16"
-  },
-  {
     "time": "09:32",
     "title": "노벨 경제학상 수상자 우드포드가 한국 경제에 던지는 경고등",
     "source": "한국NGO신문",
@@ -8506,5 +8400,131 @@
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04MHJRa0Z5U1JpUzV4NE95SnFOYTdJa3ZtRk1wVGZTVkVYVk5vZm5NcmlTS0N3bGRQeXFJUFVvdGx3dmhWeExpTHRmS1Atcy1aWnE0OW9nM1ZyOHJNVEtvZ9IBeEFVX3lxTE05cmRLUGN1VkFIMEczSTNwd3JEUFU2YndvX1E0QlpkckszODEtS3pNY3Bna0dFekpyV0M4VnVzUXA5WmdveUcwSGJUMkhCY1k4MUdNVEF2WXk0RmQyaGw5RGRBeUUtd2dleVVHNFlzMENjaElKYmdFeQ?oc=5",
     "relatedNews": [],
     "date": "2026-12-05"
+  },
+  {
+    "time": "06:01",
+    "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+    "source": "한국경제",
+    "tag": "글로벌",
+    "impact": "호재",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xeXY1aTAzSFFocEdJWV9qQ2xNZjg3SlFZSVlqZUt5SnVkX2Ewc2p5TFhFZkx3UmNGNVR6YmxQVTRlTHQyRmR2c2VVY3dRNWFfRnZaQi1jZEgxQQ?oc=5",
+    "relatedNews": [
+      {
+        "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+        "date": "2026-12-05",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xeXY1aTAzSFFocEdJWV9qQ2xNZjg3SlFZSVlqZUt5SnVkX2Ewc2p5TFhFZkx3UmNGNVR6YmxQVTRlTHQyRmR2c2VVY3dRNWFfRnZaQi1jZEgxQQ?oc=5",
+        "score": 1.0
+      },
+      {
+        "title": "美 금리 결정에 구글·아마존·삼전닉스 실적까지...코스피 운명가를 슈퍼위크[다음주 변수 미리보기]",
+        "date": "2026-10-24",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iV0cxOEYyZGZMc2lmZU5DOUJqQ3FDajBoZWw3d0I1UWhTTzVMOTFoSFZTaDRkbEc2UkJTTEp4VThxaFhpU1U1dnVUNVU5UkVVS1hZWU1CR3FKdw?oc=5",
+        "score": 0.359
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "time": "06:01",
+    "title": "\"FOMC 금리 인상은 선반영…관건은 내년 점도표\"-IBK",
+    "source": "한국경제",
+    "tag": "정책",
+    "impact": "중립",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pWkFmLTcxQmIwbC1LU29NRzBjUW5ISnBhVEUzTVF5U3I5TkdFSlp1TzBzc0kxRjJzdDhfZ01ZNVlIQVdzNzB1S0VMVUkxOTlGZGlGUGxsSW43Zw?oc=5",
+    "relatedNews": [
+      {
+        "title": "\"FOMC 금리 인상은 선반영…관건은 내년 점도표\"-IBK",
+        "date": "2026-12-04",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pWkFmLTcxQmIwbC1LU29NRzBjUW5ISnBhVEUzTVF5U3I5TkdFSlp1TzBzc0kxRjJzdDhfZ01ZNVlIQVdzNzB1S0VMVUkxOTlGZGlGUGxsSW43Zw?oc=5",
+        "score": 1.0
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "time": "06:01",
+    "title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
+    "source": "조선일보",
+    "tag": "정책",
+    "impact": "중립",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdkRzVjRTdpR2l0Sm83VkhyN0psWmRaS1UtdTB0VkRhR3I3RnhGYlp2allnVVBSRlY1ZzBJRUFlb2p1MmttTEMyMHp2ckZsdjIyUzctQzV0RlNUcUxyMFVOemc4UThham5ydmdrWXNRVjFVZlNEemRXWGlsRW5YZA?oc=5",
+    "relatedNews": [
+      {
+        "title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
+        "date": "2026-12-01",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdkRzVjRTdpR2l0Sm83VkhyN0psWmRaS1UtdTB0VkRhR3I3RnhGYlp2allnVVBSRlY1ZzBJRUFlb2p1MmttTEMyMHp2ckZsdjIyUzctQzV0RlNUcUxyMFVOemc4UThham5ydmdrWXNRVjFVZlNEemRXWGlsRW5YZA?oc=5",
+        "score": 1.0
+      },
+      {
+        "title": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
+        "date": "2026-12-03",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdkRzVjRTdpR2l0Sm83VkhyN0psWmRaS1UtdTB0VkRhR3I3RnhGYlp2allnVVBSRlY1ZzBJRUFlb2p1MmttTEMyMHp2ckZsdjIyUzctQzV0RlNUcUxyMFVOemc4UThham5ydmdrWXNRVjFVZlNEemRXWGlsRW5YZA?oc=5",
+        "score": 1.0
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "time": "06:01",
+    "title": "李대통령 \"금리 조정 불가피…국민 생활비 부담 덜어야\"",
+    "source": "한국경제",
+    "tag": "정책",
+    "impact": "중립",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TXhGdjZlVzEyaTFhOVd1dWMwMU92b0tGT3lUWDFHaS1QeF9aWEhhaV93N1htVTNRdEpiWkNWY1FNSEJqVWRxYTV5cXJVcTB1eGJEbWVMT2tvQQ?oc=5",
+    "relatedNews": [
+      {
+        "title": "李대통령 \"금리 조정 불가피…국민 생활비 부담 덜어야\"",
+        "date": "2026-12-01",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TXhGdjZlVzEyaTFhOVd1dWMwMU92b0tGT3lUWDFHaS1QeF9aWEhhaV93N1htVTNRdEpiWkNWY1FNSEJqVWRxYTV5cXJVcTB1eGJEbWVMT2tvQQ?oc=5",
+        "score": 1.0
+      },
+      {
+        "title": "李대통령 \"금리 조정 불가피…국민 생활비 부담 덜어야\"",
+        "date": "2026-12-03",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TXhGdjZlVzEyaTFhOVd1dWMwMU92b0tGT3lUWDFHaS1QeF9aWEhhaV93N1htVTNRdEpiWkNWY1FNSEJqVWRxYTV5cXJVcTB1eGJEbWVMT2tvQQ?oc=5",
+        "score": 1.0
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "time": "06:01",
+    "title": "“삼전 69만·하닉 370만 간다”는 증권가…오픈AI 악재 딛고 재시동 걸까",
+    "source": "세계일보",
+    "tag": "시장",
+    "impact": "리스크",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EV0JsT3JyVjBKTWt5TkZ1TTBvUVZ4Zi1JOXZIcnhzR0c3UVJ1SzRJVUtPZjktNTBHVkRiWDFqN1k0WVlYQ18tekZIYm9sdmFUV244OGJESlfSAVRBVV95cUxQdzRQYUhzVnNpNDRuU0ZtU2hCcVVxTDZsWWNxbWtsMkVrc25nWHZVMUNldHJKX0hSelliYXNqQU9TdVRiX1lkYnMyMG11TnRUSER3ZGo?oc=5",
+    "relatedNews": [],
+    "date": "2026-12-06"
+  },
+  {
+    "time": "06:01",
+    "title": "삼전닉스, 4~7%대 급등하다 6% 급락…7일만 상승세 꺾여(종합)",
+    "source": "연합뉴스",
+    "tag": "시장",
+    "impact": "호재",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJMEt4Qkp6a0lXOFRLenB5T19MdWw4Q3VrYnVvRXhESk1GNUZwSGk5MnB2WDZHbWY5LVFGcVpoTjQxeENCZ3VkaEFSaEM5Mmo1NVh1WEFqR2w2R2fSAWBBVV95cUxOY2o5b2JjdGRRSXNSUVQ4RGlPM0g4blNkWG1NaWhORThINXNqUmxLQjNRZmNlcG9xN0g1dnpNa190Q2FGYnVvLV9BanRFVWd2RUdZQ05yUFhpS2NDZElmeGY?oc=5",
+    "relatedNews": [],
+    "date": "2026-12-06"
+  },
+  {
+    "time": "06:01",
+    "title": "삼성전자·SK하이닉스, 낸드 시장서 고부가 경쟁…제품 구성이 실적 가늠쇠",
+    "source": "녹색경제신문",
+    "tag": "기업",
+    "impact": "중립",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wUlNnRlgtbVpfbmlhMU11UWtYOGRNcFZqZFNNeTd0UDE4RllZQzlnVU1tZUhHbzh6Nm9YYWQ2UjgxTWVxOVkwZ1VNWFRQRGxic3I1ZUc0Q0RGbUJoQjJlMFlJMXRMWlYt?oc=5",
+    "relatedNews": [],
+    "date": "2026-12-06"
+  },
+  {
+    "time": "06:01",
+    "title": "TSMC, 美에 132조 추가 투자…삼성 '긴장' SK하이닉스 '기대'",
+    "source": "이데일리",
+    "tag": "글로벌",
+    "impact": "중립",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbTlETmZaRmZyQ2U2OF92NE1SUE4zZEVaSmc2SkRkYjdkRTgtYzg2ZUFFSXNOdTMwOVhCVXdrR0x6cTR4bUNmRE82eEdNMGUxcUtYM1BOdElEbU01SV9XY1RqSzJUVU5YbkVVcUdwaDRxYkZ4T0hqcXNYNUFzZ2R3QQ?oc=5",
+    "relatedNews": [],
+    "date": "2026-12-06"
   }
 ]
