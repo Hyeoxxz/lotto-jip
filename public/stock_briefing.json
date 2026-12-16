@@ -1,55 +1,77 @@
 {
-  "updatedAt": "2026-12-16 01:08",
+  "updatedAt": "2026-12-16 18:55",
   "date": "2026-12-16",
-  "autoSummary": "2026년 12월 16일 주요 경제 뉴스 10건. 호재 4 · 리스크 2 · 중립 4",
-  "trendNote": "'코스피, 내림세 장 종료..코스닥 상승 마감' 이슈가 2026-11-14부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
+  "autoSummary": "2026년 12월 16일 주요 경제 뉴스 10건. 호재 3 · 리스크 1 · 중립 6",
+  "trendNote": "'코스피·코스닥, 내림세로 장 출발' 이슈가 2026-10-26부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
   "news": [
     {
-      "time": "01:08",
-      "title": "[코스피·코스닥 전 거래일(14일) 주요공시]",
+      "time": "18:55",
+      "title": "[코스피·코스닥 전 거래일(15일) 주요공시]",
       "source": "연합뉴스",
       "tag": "기업",
       "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LZG5Dcmk3Uk5ZRHlZU3dyZFl1bWtWTEczaDFnNlNESHlCbFh6VE9fV0hGV1hkV3QxMDJ1UzN6Z3Z0QWVKTGRzYVA2Njc3Z3lRdEFVQm52R1pBNmPSAWBBVV95cUxOMUdsbTYweDhuWU1vN3d3bHpfQ0FlNlFRTVU0RGt5dG9nSjJIb2tSYjBfRldMS3BpR0t3NTVjMTlPNVdiMmVyZzdZaWptYmFpWWxnR2dNaHhZZl9oWk1INHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMHE0bTBNNVZZTWl6bUlZcm0xUlFLVDUza1YzOTVxNW83bGR5OWtLbkpkMmF6cEFSVXFXc1k5akVEb2tfcml0RUdzZWZ1cUw3WmVZcF9zU2d6NTDSAWBBVV95cUxPdFhZY3Bhc1E0blhaaUFNdE5aZktQY0VPSFBoajlaYkk4cmpUTEFaM1lvM0xDNk1fTGo5ekJsLWw1UVFoazZzUHZaOGJGS0Voak9JVmVLUFVjX19LaW9ZX1Q?oc=5",
       "relatedNews": [
         {
           "title": "[코스피·코스닥 전 거래일(1일) 주요공시]",
           "date": "2026-12-03",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XOEpsVWtZYkpRV00xU0J6WUUxemtEaDhSRzZHeVZ0b2VIMVRnN2ZjeEJiZ3htb0RkNmNYMGpTczBRS3lRSzFGVHgtRnpZWjBTTFZORkRJc245dm_SAWBBVV95cUxNWTlldHhKdjh0b0pfQWxpVEJpTk5UQVJJckpYVmxLa2hBYlFIbkk5VkExTFNXeXZqSlZjOFBnWjBRQ3lfUUZ3bXRJSzBaSTRtOWlsOFBzM2tDMHJWck1ZdnA?oc=5",
-          "score": 0.684
+          "score": 0.67
         },
         {
           "title": "[코스피·코스닥 전 거래일(10일) 주요공시]",
           "date": "2026-11-11",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZC1iQTJnNkhpcVQwSGNxc0MySEVEXzJ0UHpIV1BqZW9yV3R6MWk3NDdLNzJSaXJ3Q2NqLUl6Z1VQVDBTVTdGWU1LQ1RfbHJseHBaRjRtNjRxZUEtdWEtetIBYEFVX3lxTE12ZC1iQTJnNkhpcVQwSGNxc0MySEVEXzJ0UHpIV1BqZW9yV3R6MWk3NDdLNzJSaXJ3Q2NqLUl6Z1VQVDBTVTdGWU1LQ1RfbHJseHBaRjRtNjRxZUEtdWEteg?oc=5",
-          "score": 0.675
+          "score": 0.661
         }
       ]
     },
     {
-      "time": "01:08",
-      "title": "코스피, 내림세 장 종료..코스닥 상승 마감",
+      "time": "18:55",
+      "title": "코스피·코스닥, 내림세로 장 출발",
       "source": "한강타임즈",
       "tag": "시장",
-      "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04YUJzdzRFeF9xT25xeTBLSUNGa25HUzZoc0xiVGI2MnZFYS1VSHgwc1FFVUlaaXFNLU5hVHFhUW1ycHg4SEczcHNGMjluNVhpb2d4bkt3RlZYc3Fkek15Umh5aVMzYk9HdXpn?oc=5",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vYTBxMTkzSTlMRWo5a3Q0WVFXOVE3dHlRWkU1LVdNM3JBc0cwVmxkNUxHUENwRktaV2pGMzdTZjc4b1Z6MU1WSU1idVRobXdjRnZEN2ZSemRIY29sWEpMRTFtUmM3WTd2azhz?oc=5",
       "relatedNews": [
         {
-          "title": "코스피, 내림세 장 종료..코스닥 상승 마감",
-          "date": "2026-11-14",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaNkNoZnF3SjBxX0cxTlJBSU56bnVrMEFIZWlpbC1yX3o2dmJqaURwVjNVcWJiYTJ4YmxPOV9ueW04TmpONGp2OGVHUWZIVTlSRm55QTBaWHBRaUdNYVFQQ0dSZlUwZngxQmFF?oc=5",
+          "title": "코스피·코스닥, 내림세로 장 출발",
+          "date": "2026-10-26",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkJVLXN6NGxUMnQtNWxxb3pVdjRPU1NoZjdLSEE4c1JKOXItTWY4Wk51T21VUWxrZ2poemtjOUY0NTBTV1oyUkhLdi1INGRuOFdMU2ZVN3Z1bGo3eDZLZWxYdm16bVRBXzlF?oc=5",
           "score": 1.0
         },
         {
-          "title": "코스피, 상승 마감..코스닥 내림세 종료",
-          "date": "2026-12-01",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xa1BuY3o5MlNqclZJVUVoU1o3Zl9XVmpBQ3ZyWENMZkczZXhrYWQ3VE5BRVd5Q2xRaHNwaW05eTJIMVQxem1IVUFpczFza3F5cjdOYXgxUGp0TjJWWWNGTmFxellpZTlJVWpn?oc=5",
-          "score": 0.653
+          "title": "코스피·코스닥, 내림세로 장 출발",
+          "date": "2026-10-30",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jd3NVSTRURWFDQ0F5TVIxNTg0emhtQnRhNk9HMW9oNjBXbTcwNVB4RWpTSFA0LVZpY1Fwc0Rmd3BGUDdxREZZRi1wcmlFa3MwT3F6aGQ3Y0dvYkQ3SVV2UWQ2SnJhT1ZsbGpn?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "01:08",
+      "time": "18:55",
+      "title": "[포토] \"내 주식 어쩌나\"…코스피·코스닥 3퍼센트 넘게 급락",
+      "source": "TradingView",
+      "tag": "시장",
+      "impact": "리스크",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZzBEWDdFb0hJWW9VWVZkWWdBYWp0eGdvNnduN1RIQ0NyMXRFY1VJQjVTZWFGYlR2OVVSV251ZFVqbVp4Ty1qaUlDQ0dvWnZWNUVKWUxueTlFN1JDZFBXSG1SQ3pwaExM?oc=5",
+      "relatedNews": [
+        {
+          "title": "[포토] \"내 주식 어쩌나\"…코스피·코스닥 3퍼센트 넘게 급락",
+          "date": "2026-10-26",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaMkgxUWNleWxSUlFmVFRGXy1GcUNJSHdIb3hNMTFpMW9UOVpaYU0yME5vQTFsb21XSUhsZWJPaERDRDljbzZmazRmMS1ZM3k2MEIwcUthcEFSQQ?oc=5",
+          "score": 1.0
+        },
+        {
+          "title": "[포토] \"내 주식 어쩌나\"…코스피·코스닥 3퍼센트 넘게 급락",
+          "date": "2026-10-27",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaMkgxUWNleWxSUlFmVFRGXy1GcUNJSHdIb3hNMTFpMW9UOVpaYU0yME5vQTFsb21XSUhsZWJPaERDRDljbzZmazRmMS1ZM3k2MEIwcUthcEFSQQ?oc=5",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "time": "18:55",
       "title": "코스피, 기관 매수에 5,100선 유지…코스닥 3%대 강세",
       "source": "산경투데이",
       "tag": "시장",
@@ -63,33 +85,33 @@
           "score": 1.0
         },
         {
-          "title": "코스피, 기관 매도에 5300선 마감…코스닥 700선 반납",
-          "date": "2026-11-13",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mWmJzTEJjLWpYV05SUm80bzNDRldRQXVvR1V0TjJnMXhIZGNCRnFMWjlUNS0zUEtzaXQxNkpkRWk4dkN1OXNlSUo5R05RQ1RVMWdfdkpCR2ZOaHJmMUlhd3BxTWNvNnJJNmN1d0syODUyWmtL?oc=5",
-          "score": 0.35
+          "title": "코스피, 기관 매수에 5,100선 유지…코스닥 3%대 강세",
+          "date": "2026-12-16",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Z29OQkV2MWVXWmZPSTlRdmJJVG5yLUYxMjlqc0Nzb0NkdjMwZDhZazY5QUFWV1ZHb19sbW9BNm1odW12OHdQYm1Mam9Ua3pheEJRSDk4WlN6eVBoWWhmaTBWOV9ZNGtmc3l1NTgzYm7SAXRBVV95cUxOQzRuYnZSYXZ0RGotM3dMS1lKM1g4NlBVTjQ4SVhiTW54cTNBV3RwT25pYVhSOEJRZmlwRE9nSk05U01JZTh0TFdGQWdDb2hJaGQ3elhSQ0dDRkV5c25hWUF4ejZSVVhkWTlPUnQ0VGl2bHpKVQ?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "01:08",
-      "title": "코스피·코스닥 동반 반등, 외국인은 코스피서 9643억 순매도",
-      "source": "데일리바이트",
-      "tag": "시장",
-      "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOE1DT01uUnpjSVlURUV6UEVhNE1WX3ZtWGNPcV85WEpnM2VRUnhpRk9mSnVUSC1UM1Y4UURjaXluNmVxbUFEdFR3SHNEbjloWUsxb1VlN3hLOEdBTzhkMVpyLWpIUmFkQXd4TTg2M09LeWJFSEU2LUhhenFDdDBZZXRYX1NZVnNlT3lCOUs0NGJoSXo4UGZibw?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "01:08",
-      "title": "\"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처'",
+      "time": "18:55",
+      "title": "年 7% 금리도 못 막은 마통…5대 은행만 45조 눈앞",
       "source": "한국경제",
-      "tag": "시장",
+      "tag": "정책",
       "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5waEJRalVkOWVwNTVueW1sMjZwYUdpMmp5WU03bWtGSFVJei1uUTFnRHJzaXFQUmVpRmo3N0RvSXIwejlIT05JOEYzWTMtbnFEcTZsbG1NbF9WUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWVmZHUW1QSUtJaWQyZEFBTkdNTGtkRUJNLXZfN0p6MW9obTRsY2Ruck5jeWlzcERNVEZOZTVMcTk3NFRyVGxPeVBCdHpaQVB1TmxrdlVxRUI3UQ?oc=5",
       "relatedNews": []
     },
     {
-      "time": "01:08",
+      "time": "18:55",
+      "title": "뉴욕연은 총재 “AI發 인플레 장기화…내년 추가 금리 인상 필요”",
+      "source": "한국경제",
+      "tag": "정책",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NeGJwc0JVWHB0UGJsTXVsOUZVRzJkSXpYQ1pDM0lBTnFQVXhGTDlrYlZGbksydUtCMHZYQ1REOUZkNHAxSHNuUzNaSUVVUmpla3FxMEJHTWtRQQ?oc=5",
+      "relatedNews": []
+    },
+    {
+      "time": "18:55",
       "title": "[뉴스 속 경제] 계속되는 금리 상승기‥한국 경제 영향은?",
       "source": "MBC 뉴스",
       "tag": "정책",
@@ -101,51 +123,54 @@
           "date": "2026-12-14",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HMlZSMmZIR0NqT095VmdWNFZpVmRUb1RiT3FRUm1iNTNTZnV4ZXBwdnh2QllOZFFkU1F1S0xVd1hFYWUwYy12VFh2enhzQzR4V0lSQjF4ejJPR0tRbHV0ZGJYeHc4ZjUtRjRORVBsZkJiWlQwRlN5R20tONIBe0FVX3lxTFBnM2oyN0xDaUZFYmQ5WGQ2ZnJpOXhxUkRwd0diX3hxczU5b1p5cldDbkNLUmxacnZsZS1ESFZvRmYwU1h6Q1g5amJNeFRGUE5CTThXWmpVd2YtZWxyTG51ekhsOVFxUVF2XzB2aUoxcEhsSUdUUGMyUXBqZw?oc=5",
           "score": 1.0
+        },
+        {
+          "title": "[뉴스 속 경제] 계속되는 금리 상승기‥한국 경제 영향은?",
+          "date": "2026-12-16",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HMlZSMmZIR0NqT095VmdWNFZpVmRUb1RiT3FRUm1iNTNTZnV4ZXBwdnh2QllOZFFkU1F1S0xVd1hFYWUwYy12VFh2enhzQzR4V0lSQjF4ejJPR0tRbHV0ZGJYeHc4ZjUtRjRORVBsZkJiWlQwRlN5R20tONIBe0FVX3lxTFBnM2oyN0xDaUZFYmQ5WGQ2ZnJpOXhxUkRwd0diX3hxczU5b1p5cldDbkNLUmxacnZsZS1ESFZvRmYwU1h6Q1g5amJNeFRGUE5CTThXWmpVd2YtZWxyTG51ekhsOVFxUVF2XzB2aUoxcEhsSUdUUGMyUXBqZw?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "01:08",
-      "title": "연 10%대 적금·4%대 예금 쏟아진다",
-      "source": "한국경제",
-      "tag": "시장",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SYkRxOGo4Z1hzcDl6N0NwUG1vSkF5Y0wxNXRKdE9DX0wtVTNaZVE5NXF3dEIyREVPNG9Jc3dKSGR4VG5SVDVuaWxnblJqZncyM0d1SWJMTTFjdw?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "01:08",
-      "title": "'대형銀 적금'에 뭉칫돈 몰린다…하락장에 다시 뜨는 고금리 매력",
-      "source": "한국경제",
+      "time": "18:55",
+      "title": "'금리인상' 11월 금통위원 \"실물경제 견조 상황 물가 상방 위험에 우선 대응\"",
+      "source": "한국금융신문",
       "tag": "정책",
-      "impact": "리스크",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQNW5JYnE1T3FzTVZ6NnFDRW9Kc1d3cmQxay05aGFsaWxTb1p2dU5IQ0lQOHRMR290OTh3ZVhBT1NVU1BCN3VYcXlhUHIwUE9aSlJrMFFZbFRFdw?oc=5",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBySzJtVmRSV3JkYVlCcXRKanJQanZOYmpmM1RJdkg3VE9haWgzeUJwY1B6ZDBPSnRHS0k0T3YxU3FTV1JPUHFnQmZob0FkNkdSR0ZrRWduc2RLLUgwNjJscTJHNkloTTlocDR3TF9nX1JyUlluR1kxMHlSaHA?oc=5",
       "relatedNews": []
     },
     {
-      "time": "01:08",
-      "title": "HBM 열세 만회한 삼성전자, 선단공정으로 SK하이닉스 맹추격",
-      "source": "블로터",
+      "time": "18:55",
+      "title": "삼성전자·SK하이닉스 6兆 던진 外人…자사주 매입 종료 후 수급 향방은",
+      "source": "뉴시스",
       "tag": "기업",
       "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ydjVac05QRHJfclFHbkVKdUFwTVUwRjh1djRpRm5aWFYzd0V5QjZvdTl6SFpTOUp1Z0hWZ0dOWUV5LTBjUklVMl9lSUcyUExSelRBb3pIRy1RMVlKLXdoZ2VfZnZRZjdY0gFsQVVfeXFMTmdvdXBxUzVQdWNvaHdJazQ0LWlLNFJETGtmakQ5akVjVnBrRGVZd2dndlhuVlQ0b0UwUHQ4TGRSRzBvb05UN1Rsd29YWHA3VEpteFZCOVRlRDRDTzZyNXJELU5seW83dnVCZTNs?oc=5",
-      "relatedNews": [
-        {
-          "title": "삼성전자, 3분기 HBM 매출서 SK하이닉스 추월 전망…번스타인 분석",
-          "date": "2026-10-27",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lNWJxNnVLMXc1dERVV1NHMjVRQWJabGVZZE9OV0JJT1d2R1lmMXZYQTJCQ0pYSXE4Zk1SeWFxLTZra3d1ZjQ1UG5pVQ?oc=5",
-          "score": 0.273
-        }
-      ]
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BWThCdGViZzdMWDlVVzdSd0ZPemo2MGNqeHdreXRQS2x6YjNadFVSZmJaOFZIcTgzMjRkYWVvYXNaUUlvaEJKOWpxaHAwM3FxdGstQWJQWnNFR2U2dnk1btIBeEFVX3lxTE82NkdRQW5kQXUxQlBIRXVCNmRYUVUwQlRoUml2dGpKY252SFE3bE13WFZvakEtbXdCTElULXN4M1p1Y3lEeDVSN3YwQm9MdUNSR3ZvcjhYY2lTNTFrTno3aG55cnVRT1d6QV9XaTVybnpSMlhEZzJKRg?oc=5",
+      "relatedNews": []
     },
     {
-      "time": "01:08",
-      "title": "美 AIDC 투자 축소 '움직임'···삼성전자·SK하이닉스, 하락 사이클 '경고음'",
-      "source": "서울파이낸스",
-      "tag": "글로벌",
-      "impact": "리스크",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMQVFwLVdkVkE5Wm5KQzFsakp6UEU3eXFyY0p6U1F4dXMycVpZbWpNSFI5Q0IzOVRtUUZDaElIaTNtRWhuYkNfaXlnV09IOF90YmpvMWdxNXpKOW5lQmthUVNRaGd0V1NjWXc?oc=5",
-      "relatedNews": []
+      "time": "18:55",
+      "title": "삼성전자·SK하이닉스, AI 우려 딛고 동반 1%대 반등[핫스탁](종합)",
+      "source": "뉴시스",
+      "tag": "기업",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aWnZhRmpJc2l4REU0T3Z6dkdQTzNDLXVnQ0hhbmlPd1pyNmNIZFo5YmpYTGRrV0oxaU4tTDIyM2JoalZQcmdaQzBFRi1VSlM1RExOd1JSN0NyX2k1MFl6V9IBeEFVX3lxTE9fekIzZ1NIM1Q5YVlvMkNIUm1kSjNYS1A1VkJhSWdGb1dPMHhDNk9kNTRrbzg4bXRWbG9oYUtYejQxUkxQNFBWaWRkbXluLU9ESXRadGszX0pNcUc0YUxpRWkxd0JNUDdabDAybHZMREhWMWtSbVAwTw?oc=5",
+      "relatedNews": [
+        {
+          "title": "삼성전자·SK하이닉스 폭등…外人 7600억원 쓸어 담았다[핫스탁](종합)",
+          "date": "2026-10-29",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04WTFRNGZMbWp3QlBmYk4zRjN1c1JtVVBWcngwRDdVRVptaWdzQlFvdkFtT1kzVXZyMmVEVW1NV2c0U2tyTkxUbHNHd1pLd1RFYk9sN2xuR2F2SU1EMy1RUNIBeEFVX3lxTE9ITGg4RS1leG55V0YyTFY3TGZFaWpZRWRuUjFSazIwZU1jcHpZTGtWUEZpMDMtYUVudUtPTWx2TDZUYTJEc0E5cVJGY05RZ3pVTlpLYzNvT3lkYmtiWG1jRVRYX0kzN3dtSGxLNzd2Q0cyUG9NY1BTcA?oc=5",
+          "score": 0.401
+        },
+        {
+          "title": "'검은 금요일' 삼성전자 6%↓SK하이닉스 8%↓[핫스탁](종합)",
+          "date": "2026-12-12",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFQUlGUW1aOWIwY0xWakZDaGtsSkc4bzBNU0ZIT2VidG9qSlJYLV9tVU5FMjVGYmdNVDMtWVRMRlFLM2RHR3lwX2FkOUZPTTkzVTZZemZ1c0pJRE9MLVJIc9IBeEFVX3lxTE1FR2ptUmdCdWs5eTNoMlV5YzB3QkxqbFQ5WFl6UXZRQ01yQXkzT0MwZzI1SDJ4MTJXM0Nfc0xaVGI4N0c2N245bnhyRTJPalZ6WHRfREVxYXdaN1BiRC1kU0RpQlRWTkdqZGVrMTBGQXVfMTBQUGgwUQ?oc=5",
+          "score": 0.399
+        }
+      ]
     }
   ],
   "aiSummary": null
