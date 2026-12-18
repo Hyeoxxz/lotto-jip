@@ -1,177 +1,171 @@
 {
-  "updatedAt": "2026-12-17 11:39",
-  "date": "2026-12-17",
-  "autoSummary": "2026년 12월 17일 주요 경제 뉴스 10건. 호재 4 · 리스크 1 · 중립 5",
-  "trendNote": "'코스피·코스닥, 오름세로 장 출발' 이슈가 2026-10-27부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
+  "updatedAt": "2026-12-18 10:38",
+  "date": "2026-12-18",
+  "autoSummary": "2026년 12월 18일 주요 경제 뉴스 10건. 호재 4 · 리스크 3 · 중립 3",
+  "trendNote": "'코스피, 내림세 출발..코스닥 상승 개장' 이슈가 2026-10-29부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
   "news": [
     {
-      "time": "11:39",
-      "title": "코스피·코스닥, 오름세로 장 출발",
-      "source": "한강타임즈",
-      "tag": "시장",
+      "time": "10:38",
+      "title": "[코스피·코스닥 전 거래일(17일) 주요공시]",
+      "source": "연합뉴스",
+      "tag": "기업",
       "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNYWEySWVQTk15Nmpha0cxcTNISW94VTNCYlFSU2Jzc3JTWk9jLWYwWk1fcEVFdnZ0VC1vTUp0cXl0aGFFQXU2OVRtWENsUEFLZ244aWhXUEcyaHY1WnlvSzJkZVVHY1lvOEd3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DWXo3dzNnalNuX0poSzk5X0VkYVFEYUlUWUphOEh1NXgxMGpYRUJsS3JzWEFPcGx0cXpCTDQ3TEtpbGVUTWozeEd5cV9ja0FvQjllSmw0YUJJclQySUs2UtIBYEFVX3lxTE5DWXo3dzNnalNuX0poSzk5X0VkYVFEYUlUWUphOEh1NXgxMGpYRUJsS3JzWEFPcGx0cXpCTDQ3TEtpbGVUTWozeEd5cV9ja0FvQjllSmw0YUJJclQySUs2Ug?oc=5",
       "relatedNews": [
         {
-          "title": "코스피·코스닥, 오름세로 장 출발",
-          "date": "2026-10-27",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsVFhnd1g1R0VFTlk0eVpNNjZ4RHhFTDZrOVJSMERONGl5Q25HSDRxdExPMnpweGI3dDVrT2VHV2loVnhDZnhTU2Z0NXM5cWlfTFE3ZXVzY201SXl6X0ZUR3liNHV6WUVXQkY0?oc=5",
+          "title": "[코스피·코스닥 전 거래일(7일) 주요공시]",
+          "date": "2026-12-08",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMzRaTUdYdlE3YzktcV9mR2lINFZVVjNWM0l3S2xvLXd4QXctd1lVb3Y4UDdxZUs1RXFqLVJrTDZqVDhwOEpiVlllQ1AyT0ZDU1d3b0lrVW5mUnfSAWBBVV95cUxNQW94eWVBd28wYWRtYnBxNTF3YXE2bmp0Wjh5d1A4Mmg3RVNHQ2oydW0zMzFDOGZjb1lXWmNjSzNJUGRiLU9lT1V1Mi1MRk5RSFdlQXo2dUJRUHpsZlNBRjI?oc=5",
+          "score": 0.719
+        },
+        {
+          "title": "[코스피·코스닥 전 거래일(7일) 주요공시]",
+          "date": "2026-12-09",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMzRaTUdYdlE3YzktcV9mR2lINFZVVjNWM0l3S2xvLXd4QXctd1lVb3Y4UDdxZUs1RXFqLVJrTDZqVDhwOEpiVlllQ1AyT0ZDU1d3b0lrVW5mUnfSAWBBVV95cUxNQW94eWVBd28wYWRtYnBxNTF3YXE2bmp0Wjh5d1A4Mmg3RVNHQ2oydW0zMzFDOGZjb1lXWmNjSzNJUGRiLU9lT1V1Mi1MRk5RSFdlQXo2dUJRUHpsZlNBRjI?oc=5",
+          "score": 0.719
+        }
+      ]
+    },
+    {
+      "time": "10:38",
+      "title": "코스피, 내림세 출발..코스닥 상승 개장",
+      "source": "한강타임즈",
+      "tag": "시장",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sbko2Nl9Oc20tMWJXNHBQRWJSWDVXcTd6VGp0N1pfbWxaWkdnNnpZV1RNNjdvdEFrOGNISXRvOHVkTFYwM1lXRlpQTzNlLUhfWGJpOFMtc0NsVHBpbnRlVjdyX3FZSEo1V2tN?oc=5",
+      "relatedNews": [
+        {
+          "title": "코스피, 상승 출발..코스닥 내림세 개장",
+          "date": "2026-10-29",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jbVJNb0ZKcXJ5cWxVZnFaZlo2aUtzamtUbjhwRXFCVnRuOXJ0SXdZQlB6OU1tWlc1blVmSmp2R0RMelM2bzdsV2k0YU5JSzh6MjlqSlZ4VzF0RC0tb21MeXd3R2ZCR1V1SWc4?oc=5",
           "score": 1.0
         },
         {
-          "title": "코스피·코스닥, 오름세로 장 출발",
-          "date": "2026-10-28",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42WVlCRF9qUDQ1S1hwbGV1S29BYk12UTlQeWl5blJJU0FETjBXN3lzSVZhT1RKZHhwN2pYMFlIRmt4RGx6dENXRW94dElnNWM4ZTZMWDl6WGN3NFVsZlNGMVZvVkpEU1E2S0gw?oc=5",
+          "title": "코스피, 상승 출발..코스닥 내림세 개장",
+          "date": "2026-11-12",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJTkU3RnF0UWx0U0xxaE50NUZPRy1vZThuVDRNNndiTXYtcG9xQ3FuclMwN2dfcFd1dHg5X0JwUV9CSXMzX05SbWdEX0hENEhicEZISE1SM1RfaElSYnBMNGRPY1FnODZ5ZTQ0?oc=5",
           "score": 1.0
         }
       ]
     },
     {
-      "time": "11:39",
+      "time": "10:38",
+      "title": "[포토] \"내 주식 어쩌나\"…코스피·코스닥 3퍼센트 넘게 급락",
+      "source": "TradingView",
+      "tag": "시장",
+      "impact": "리스크",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVHhxMGpnTnRhVFYwSWZPVTBDWHlxM0NiaEgzc2tpbENQb1U5WHUyNXdRTEI1cEw0dzJRZFpIaXU2SVlxTXhJTHJMT1F5LTducFVQZzVRNnhueFZGVDRUU3FkRERIVlN2?oc=5",
+      "relatedNews": [
+        {
+          "title": "[포토] \"내 주식 어쩌나\"…코스피·코스닥 3퍼센트 넘게 급락",
+          "date": "2026-12-16",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZzBEWDdFb0hJWW9VWVZkWWdBYWp0eGdvNnduN1RIQ0NyMXRFY1VJQjVTZWFGYlR2OVVSV251ZFVqbVp4Ty1qaUlDQ0dvWnZWNUVKWUxueTlFN1JDZFBXSG1SQ3pwaExM?oc=5",
+          "score": 1.0
+        },
+        {
+          "title": "[포토] 상승세로 출발한 국내 증시, 코스피·코스닥 강세",
+          "date": "2026-11-10",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfcTJoaDBjMmxub1VlLWZ2OWtmRFo1SjIyN2d0NWozRWI5NGtrRHBya3BXRW5XLWxQSFEtNENya3l5VWZuSzNvcTNBTGx5b041QnVzb3FoUk1VazFDTmJtajA2ODZnVEhTVUl0UA?oc=5",
+          "score": 0.273
+        }
+      ]
+    },
+    {
+      "time": "10:38",
       "title": "전약후강 코스피 반등, 코스닥↓",
       "source": "KB Think",
       "tag": "시장",
       "impact": "호재",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YNHZGZDZxY1ZRQWhiRkpReHQ1bmdOUlNHRlN4TktQUlBpdFFleW1sZlNzWWJnUmNzakFqLUhadVduVG9zNW9UVVNURGV5bDZKNWFaaGVvX2ZUSXRrWmxKZUFTWkl3VXVIeVFwbw?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "11:39",
-      "title": "[코스피·코스닥 전 거래일(15일) 주요공시]",
-      "source": "연합뉴스",
-      "tag": "기업",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMHE0bTBNNVZZTWl6bUlZcm0xUlFLVDUza1YzOTVxNW83bGR5OWtLbkpkMmF6cEFSVXFXc1k5akVEb2tfcml0RUdzZWZ1cUw3WmVZcF9zU2d6NTDSAWBBVV95cUxPdFhZY3Bhc1E0blhaaUFNdE5aZktQY0VPSFBoajlaYkk4cmpUTEFaM1lvM0xDNk1fTGo5ekJsLWw1UVFoazZzUHZaOGJGS0Voak9JVmVLUFVjX19LaW9ZX1Q?oc=5",
       "relatedNews": [
         {
-          "title": "[코스피·코스닥 전 거래일(15일) 주요공시]",
-          "date": "2026-12-16",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMHE0bTBNNVZZTWl6bUlZcm0xUlFLVDUza1YzOTVxNW83bGR5OWtLbkpkMmF6cEFSVXFXc1k5akVEb2tfcml0RUdzZWZ1cUw3WmVZcF9zU2d6NTDSAWBBVV95cUxPdFhZY3Bhc1E0blhaaUFNdE5aZktQY0VPSFBoajlaYkk4cmpUTEFaM1lvM0xDNk1fTGo5ekJsLWw1UVFoazZzUHZaOGJGS0Voak9JVmVLUFVjX19LaW9ZX1Q?oc=5",
-          "score": 1.0
-        },
-        {
-          "title": "[코스피·코스닥 전 거래일(1일) 주요공시]",
-          "date": "2026-12-03",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XOEpsVWtZYkpRV00xU0J6WUUxemtEaDhSRzZHeVZ0b2VIMVRnN2ZjeEJiZ3htb0RkNmNYMGpTczBRS3lRSzFGVHgtRnpZWjBTTFZORkRJc245dm_SAWBBVV95cUxNWTlldHhKdjh0b0pfQWxpVEJpTk5UQVJJckpYVmxLa2hBYlFIbkk5VkExTFNXeXZqSlZjOFBnWjBRQ3lfUUZ3bXRJSzBaSTRtOWlsOFBzM2tDMHJWck1ZdnA?oc=5",
-          "score": 0.682
-        }
-      ]
-    },
-    {
-      "time": "11:39",
-      "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
-      "source": "히트뉴스",
-      "tag": "시장",
-      "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
-      "relatedNews": [
-        {
-          "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
-          "date": "2026-12-04",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
-          "score": 1.0
-        },
-        {
-          "title": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
-          "date": "2026-12-04",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
+          "title": "전약후강 코스피 반등, 코스닥↓",
+          "date": "2026-12-17",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YNHZGZDZxY1ZRQWhiRkpReHQ1bmdOUlNHRlN4TktQUlBpdFFleW1sZlNzWWJnUmNzakFqLUhadVduVG9zNW9UVVNURGV5bDZKNWFaaGVvX2ZUSXRrWmxKZUFTWkl3VXVIeVFwbw?oc=5",
           "score": 1.0
         }
       ]
     },
     {
-      "time": "11:39",
-      "title": "\"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처'",
+      "time": "10:38",
+      "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
       "source": "한국경제",
-      "tag": "시장",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5waEJRalVkOWVwNTVueW1sMjZwYUdpMmp5WU03bWtGSFVJei1uUTFnRHJzaXFQUmVpRmo3N0RvSXIwejlIT05JOEYzWTMtbnFEcTZsbG1NbF9WUQ?oc=5",
+      "tag": "글로벌",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDYUdrQmtBcGVQTl9LdnJQeU1HQlEzaG1xLUY5Q2wtVGV0M1JnZHlzVUpnMGhRb0xVSGcza3hzd0d1SDEta19kN0t6SUdIbFhMU0VkWXZ3QUhNdw?oc=5",
       "relatedNews": [
         {
-          "title": "\"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처'",
-          "date": "2026-12-16",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5waEJRalVkOWVwNTVueW1sMjZwYUdpMmp5WU03bWtGSFVJei1uUTFnRHJzaXFQUmVpRmo3N0RvSXIwejlIT05JOEYzWTMtbnFEcTZsbG1NbF9WUQ?oc=5",
-          "score": 1.0
+          "title": "한은, 기준금리 3.25%로 인상…내년 성장률 전망 4.1%로 상향",
+          "date": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yd0t4V2dSVXYyYkNZWmpvMkdXMUZ1NW1UVDJyQlRIUzhYaTMxOGdKMmtlOXVZZHJvYS1oay1PSXdpTnZTY3d0ZlNUT1BOVU1nSlMySTNkZkxqQQ?oc=5",
+          "score": 0.366
         }
       ]
     },
     {
-      "time": "11:39",
+      "time": "10:38",
+      "title": "[속보] 영국 기준금리 연 4%로 동결",
+      "source": "한국경제",
+      "tag": "정책",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LakY1QlNma1lQekllZ2FTX25Hd014OFkzdnZ2eGZ3bUdvcVZXaHZtR1JjOE9kVXRnbW95cmtaMkdNai1lMnNReXdtY1Zkd0pjS2c3TXMtVW4wQQ?oc=5",
+      "relatedNews": [
+        {
+          "title": "[속보] Fed, 美 기준금리 연 3.75~4.00%로 동결 [Fed워치]",
+          "date": "2026-10-30",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGZGVYX3h1azkyamk0MXlUd2RrX0VHRno2VkFBeEQ0aTZNWHd2QlFpQ3dMZkVuakx5clU5RXhJdHczbmxmS3hXdWJpejZVNnlRZTQzeUc4T2U0QQ?oc=5",
+          "score": 0.392
+        },
+        {
+          "title": "[속보] Fed, 美 기준금리 연 3.75~4.00%로 동결 [Fed워치]",
+          "date": "2026-10-31",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGZGVYX3h1azkyamk0MXlUd2RrX0VHRno2VkFBeEQ0aTZNWHd2QlFpQ3dMZkVuakx5clU5RXhJdHczbmxmS3hXdWJpejZVNnlRZTQzeUc4T2U0QQ?oc=5",
+          "score": 0.392
+        }
+      ]
+    },
+    {
+      "time": "10:38",
       "title": "인도네시아, 올해 다섯 번째 금리 인상…루피아 급락 방어 총력",
       "source": "한국경제",
       "tag": "정책",
       "impact": "리스크",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82TDlPSHNnd010bU5qMjFzWVltdjBwNnd4QTdlTGJTcDRkZUU2ODBtWEk5ZXQ2MXAtQk1aZms5SzFkWGtwY2xSZDBReGpzMVdubXdUb0pXejNfQQ?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "11:39",
-      "title": "'실탄이 없으면 채우면 되지'…빚투 개미들 자신만만한 이유",
-      "source": "한국경제",
-      "tag": "시장",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiMVpiLVZuOWNJeVd6TTdXRFNjYk5xRHo0cElfQkpXRHAwZWtGYjJTVUR0SnktbUxKYUdFQ29LVkYyaHdFVThDQ1BMSHlYbFFQc1NVejdLMDV0QQ?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "11:39",
-      "title": "뉴욕연은 총재 “AI發 인플레 장기화…내년 추가 금리 인상 필요”",
-      "source": "한국경제",
-      "tag": "정책",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NeGJwc0JVWHB0UGJsTXVsOUZVRzJkSXpYQ1pDM0lBTnFQVXhGTDlrYlZGbksydUtCMHZYQ1REOUZkNHAxSHNuUzNaSUVVUmpla3FxMEJHTWtRQQ?oc=5",
       "relatedNews": [
         {
-          "title": "뉴욕연은 총재 “AI發 인플레 장기화…내년 추가 금리 인상 필요”",
-          "date": "2026-12-16",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NeGJwc0JVWHB0UGJsTXVsOUZVRzJkSXpYQ1pDM0lBTnFQVXhGTDlrYlZGbksydUtCMHZYQ1REOUZkNHAxSHNuUzNaSUVVUmpla3FxMEJHTWtRQQ?oc=5",
+          "title": "인도네시아, 올해 다섯 번째 금리 인상…루피아 급락 방어 총력",
+          "date": "2026-12-17",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82TDlPSHNnd010bU5qMjFzWVltdjBwNnd4QTdlTGJTcDRkZUU2ODBtWEk5ZXQ2MXAtQk1aZms5SzFkWGtwY2xSZDBReGpzMVdubXdUb0pXejNfQQ?oc=5",
           "score": 1.0
         }
       ]
     },
     {
-      "time": "11:39",
-      "title": "[특징주] AI 업황 '겹호재'⋯삼성전자·SK하이닉스 '강세'",
-      "source": "아이뉴스24",
-      "tag": "기업",
-      "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfRVBpaURhakEzVXFDbExYcHZjb1JfQlRmcHJBZGJpZkxMR1dMelRmeG90bnFtUWtPTk1xd0xVWm1VZm0zekwyYkVyUQ?oc=5",
-      "relatedNews": [
-        {
-          "title": "[특징주] 삼성전자·SK하이닉스, 엔비디아 등 하락.. 동반 '약세'",
-          "date": "2026-11-12",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjZySGpHU2tjTnBoVE9uTzdEZmFDbjh5UGVQUXJLbTFoZUpjUWE1TExrZVc2QndzN0xETjIzblRDS2RodXIta1BPT3pFTU5fblViMjVJUmtOTmZOTlBRcEdKZS1NRnZRX0VDQ2wzSTNuc2xsM0E3Q2ZMY0ZUbEVndG5OcVV6ZTg?oc=5",
-          "score": 0.33
-        },
-        {
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 폭락에 동반 약세",
-          "date": "2026-11-23",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zSVJuR3RJdzE0R3NlSmd2SHlQVHRCQ0sxdFpSUXpiQnNiWVFTU0NrbnNpYXMycG9Zc2hrTUphRXFGcE90Y1pFa3ZjaE5oSVU4ZldITjJwUmNkQQ?oc=5",
-          "score": 0.322
-        }
-      ]
+      "time": "10:38",
+      "title": "美이어 유럽도 금리인상…영란은행은 '깜짝 동결'",
+      "source": "한국경제",
+      "tag": "글로벌",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRLVhRcVJ2RW92MWFUQUJZR1ZhalNfZHZjSmtaWjB4REFBMFA2emMtME5rYWlNWDB5Qlk1WGRySWctaFJOZ21yLS14SzBDM2pqdU55MW1NLTJtdw?oc=5",
+      "relatedNews": []
     },
     {
-      "time": "11:39",
-      "title": "[특징주] 삼전·닉스, 美반도체 급반등에 장 초반 2∼3%대 강세",
-      "source": "연합뉴스",
-      "tag": "글로벌",
+      "time": "10:38",
+      "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대하는 이유",
+      "source": "파이낸셜뉴스",
+      "tag": "기업",
+      "impact": "리스크",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kcjRiUHJuY01RUDZoRmpuZVpHdmhtVlBMWElfNVFwX0dHaWZwdU10VWh4VVFnQTItcEJWLXBXWEhnb3c1ZVBuRmJHdXZyTFJObENJNWlsWWdrUQ?oc=5",
+      "relatedNews": []
+    },
+    {
+      "time": "10:38",
+      "title": "\"지나친 흥분은 금물\"…삼성전자·SK하이닉스, 연속 급등 어려운 이유",
+      "source": "뉴시스",
+      "tag": "기업",
       "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbk9iMUo2LXBZZmlFVFZKX2wwN2dlelUtb25SdVo5YlFka3djZ0c3Vlh6TDhITTJYc01LMUpXSjFBZDA0Q0FRQXZaeGpxQm9kNExHZ0ZmeHA1VlU?oc=5",
-      "relatedNews": [
-        {
-          "title": "[특징주] 삼성전자, 장 초반 4%대 급락…SK하이닉스는 6%↓",
-          "date": "2026-11-20",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yUGM0bzl0T3cwY25fTXh2M01aLVc5aEtydHh6cjV3azlkVVhETmFfakR6STdfTjBDY1RlWGJNV1dLWlc5eWZldkI5TnA4UGFJWkVETDYyZHJxbzjSAWBBVV95cUxQSG5weWdxVUdEa2dJdmMxNW1XRWxCMUQ2SXFEMXFZZl9GeHVYUlc1elN2aVFnOFRvR2VWTTE0QkNSM0RQNGpvZFJOc0JwTVlLb0VfREx3N2w4T3d4M3Q2T2M?oc=5",
-          "score": 0.293
-        },
-        {
-          "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 폭락에 동반 약세",
-          "date": "2026-11-23",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zSVJuR3RJdzE0R3NlSmd2SHlQVHRCQ0sxdFpSUXpiQnNiWVFTU0NrbnNpYXMycG9Zc2hrTUphRXFGcE90Y1pFa3ZjaE5oSVU4ZldITjJwUmNkQQ?oc=5",
-          "score": 0.278
-        }
-      ]
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoSzd6cVJSRTltdG1ncFJNNWozWTR0dXUxaVV0a1hUZ3B1bmFwbHQtSFlVdGg4TzJCalY2NTdWTXp0dTU2Sld3OVQ4VmV0U0pmdURCMUFPZi1uUDI4cVhrbNIBeEFVX3lxTE9JRG80ZGZGdW5lWE1FYk5qSVVFWlVIRlJmanlYUGdCbkRtUE16UlV4Rk5HVWtBMG1JemMwNHRsQ0V5SmI2Nm5sWm13QWZCQndwTDIzOXdNVGpvR2hyR01yTGp3eG1JMmVRcDBpVWFTdHE4NkJTNzgwag?oc=5",
+      "relatedNews": []
     }
   ],
   "aiSummary": null
