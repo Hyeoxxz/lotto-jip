@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26 11:29",
-  "date": "2026-12-26",
-  "autoSummary": "2026년 12월 26일 주요 경제 뉴스 10건. 호재 2 · 리스크 1 · 중립 7",
-  "trendNote": "'[코스피·코스닥 전 거래일(24일) 주요공시]' 이슈가 2026-12-16부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
+  "updatedAt": "2026-12-27 03:04",
+  "date": "2026-12-27",
+  "autoSummary": "2026년 12월 27일 주요 경제 뉴스 10건. 호재 2 · 리스크 1 · 중립 7",
+  "trendNote": "'[코스피·코스닥 전 거래일(24일) 주요공시]' 이슈가 2026-12-25부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
   "news": [
     {
-      "time": "11:29",
+      "time": "03:04",
       "title": "[코스피·코스닥 전 거래일(24일) 주요공시]",
       "source": "연합뉴스",
       "tag": "기업",
@@ -19,15 +19,15 @@
           "score": 1.0
         },
         {
-          "title": "[코스피·코스닥 전 거래일(14일) 주요공시]",
-          "date": "2026-12-16",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LZG5Dcmk3Uk5ZRHlZU3dyZFl1bWtWTEczaDFnNlNESHlCbFh6VE9fV0hGV1hkV3QxMDJ1UzN6Z3Z0QWVKTGRzYVA2Njc3Z3lRdEFVQm52R1pBNmPSAWBBVV95cUxOMUdsbTYweDhuWU1vN3d3bHpfQ0FlNlFRTVU0RGt5dG9nSjJIb2tSYjBfRldMS3BpR0t3NTVjMTlPNVdiMmVyZzdZaWptYmFpWWxnR2dNaHhZZl9oWk1INHc?oc=5",
-          "score": 0.69
+          "title": "[코스피·코스닥 전 거래일(24일) 주요공시]",
+          "date": "2026-12-26",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWVHZFVVpHeXNOVzhNWVowRTBLWkRqNWlpeG9NWDJXTTZ5R29FRHEzX1U2aTlnT3BmVHZ3OFp0UHEtVXVaOXYtejRjTmVta0wxeUItc0lQMmt6ZzTSAWBBVV95cUxNTVUyWXJ3bEtWVDBVOTBoa1Vadzl4UkV5QUxzV01tUVE5bE10dmdCMThPN3dQTUVjLVgweU5UOGItUW9obzVQMEZNMWVwTzV1OUFndU5PQy1FY25vUmdmblo?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "11:29",
+      "time": "03:04",
       "title": "코스피·코스닥, 오름세로 장 출발",
       "source": "한강타임즈",
       "tag": "시장",
@@ -49,7 +49,7 @@
       ]
     },
     {
-      "time": "11:29",
+      "time": "03:04",
       "title": "기관 순매수 코스피↑, 코스닥은↓",
       "source": "KB Think",
       "tag": "시장",
@@ -63,15 +63,15 @@
           "score": 1.0
         },
         {
-          "title": "상승 흐름 이어간 코스피, 코스닥은↓",
-          "date": "2026-12-01",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WMDNqZDMtdFJGYS0taFRCeHczMEZuN1dwVzJrWVl2NElfbXpXUHVVbll3MWY4dlVubDNfX2czT3hCN2xlM3ZiWFlEMXZvQUxfbXZPUGpyTFI0cmkzMVVMTC1lSl9FRXBVM0xIRQ?oc=5",
-          "score": 0.352
+          "title": "기관 순매수 코스피↑, 코스닥은↓",
+          "date": "2026-12-26",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIOU0weUcxUzYweVFvbWNFa04zX1Uzc0VrWkYwQjVRMUhHbGFHcTdKcGxJSnNzSzBNYTd1VmF3eHEtSHJpbkhUTEFVTV9mRGhVNC1NNmtTS21qSlBoRnJ5VGJmdEZpZkIzX1RlTA?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "11:29",
+      "time": "03:04",
       "title": "코스피, 정책자금·외국인 매수에 0.97% 상승…5223선 마감",
       "source": "산경투데이",
       "tag": "정책",
@@ -93,16 +93,7 @@
       ]
     },
     {
-      "time": "11:29",
-      "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
-      "source": "한국경제",
-      "tag": "정책",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HdTFQZkVldGEyU1J4cFVYRGpBVlpzc1JLMlVnNEpzYVBfN3NULTd4VGhJSXBVMVl4MXlYU0xWcEp5dUdydWgtVVFPQkdjVjdXWTNZNVpVZVlHUQ?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "11:29",
+      "time": "03:04",
       "title": "美 11월 근원 PCE 3.4% 상승…추가 금리 인상 가능성 여전",
       "source": "한국경제",
       "tag": "글로벌",
@@ -124,7 +115,23 @@
       ]
     },
     {
-      "time": "11:29",
+      "time": "03:04",
+      "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+      "source": "한국경제",
+      "tag": "정책",
+      "impact": "중립",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HdTFQZkVldGEyU1J4cFVYRGpBVlpzc1JLMlVnNEpzYVBfN3NULTd4VGhJSXBVMVl4MXlYU0xWcEp5dUdydWgtVVFPQkdjVjdXWTNZNVpVZVlHUQ?oc=5",
+      "relatedNews": [
+        {
+          "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+          "date": "2026-12-26",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HdTFQZkVldGEyU1J4cFVYRGpBVlpzc1JLMlVnNEpzYVBfN3NULTd4VGhJSXBVMVl4MXlYU0xWcEp5dUdydWgtVVFPQkdjVjdXWTNZNVpVZVlHUQ?oc=5",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "time": "03:04",
       "title": "[속보] 피치, 韓 신용등급 'AA-' 유지…내년 금리 3.75% 전망",
       "source": "한국경제",
       "tag": "정책",
@@ -146,7 +153,7 @@
       ]
     },
     {
-      "time": "11:29",
+      "time": "03:04",
       "title": "\"금리 세 번 인상, 서울 10억 아파트 1억 하락하는 효과\"",
       "source": "한국경제",
       "tag": "정책",
@@ -160,29 +167,42 @@
           "score": 1.0
         },
         {
-          "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-          "date": "2026-12-23",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VC1JeTVqNEZfeG8xUnVfdUsyS1RIQnN5bnV5SF9XM1pna0UzcG53Tk51ajFuWGtuMkdreERfRHhNclZydHdxNGhhRDNNZnBVTFJ2TlZ1NXJtZw?oc=5",
-          "score": 0.393
+          "title": "\"금리 세 번 인상, 서울 10억 아파트 1억 하락하는 효과\"",
+          "date": "2026-12-26",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ETXB6RV9qcW9sOVlXcUhXdUZHX3ZRbk9fSHk4T3NPRmhiUDRDVnpYTjRJTzhreWdTOEVnVV9qV3dVd2JGNDVnVEJ0ME5CbnktWDBnNG5kYmxnZw?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "11:29",
-      "title": "D램 이어 HBM도 역전…내년 메모리 시장 ‘삼성 천하’ [biz-플러스]",
-      "source": "서울경제",
+      "time": "03:04",
+      "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더]",
+      "source": "세계일보",
       "tag": "기업",
       "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45Njc2WXViQ2NYcmIzMnhGZWZISTYzc0k2RFdvbHdGUWFkMXM0M2ZQRHdhTWpSbUxiaEJnM3dFbG8weDZWQXNGN3Q0UlFVNmt3cGfSAVNBVV95cUxQWF9meGFGTk1VYkRuY0h5Sng3R1pRWkc0anc4ZGh5OHItQVZQRF9RZEFqTm1rVWlmcHduM2REQWJDT1B1VzUxd2ZNUVlXUHFQdWpfdw?oc=5",
-      "relatedNews": []
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjA1TWNKV1hqbkFZdFpjWS11OWZBVzZsWGNyQ2d6OVJMX0ZQY1JONkxxbWlFVjFabnhMSlNtVm9WV0pHMWNYMk1abnpUa0NEbkx6aWZiS2g?oc=5",
+      "relatedNews": [
+        {
+          "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더]",
+          "date": "2026-12-25",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjA1TWNKV1hqbkFZdFpjWS11OWZBVzZsWGNyQ2d6OVJMX0ZQY1JONkxxbWlFVjFabnhMSlNtVm9WV0pHMWNYMk1abnpUa0NEbkx6aWZiS2g?oc=5",
+          "score": 1.0
+        },
+        {
+          "title": "삼성·SK하이닉스, 역대 최대 시설투자…3분기 누적 88조원",
+          "date": "2026-11-17",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQeVRwVk5USmt6MzRUSU16LXpVXzA3cW4wUDlRTEJzR1c5NEVIYmQ5WW96VnhBdHBPMGNOejNOR1F2NmtwOTZidUJSMlVwelk4ZndXNWxR?oc=5",
+          "score": 0.265
+        }
+      ]
     },
     {
-      "time": "11:29",
-      "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾일 수도\"",
-      "source": "이데일리",
-      "tag": "기업",
+      "time": "03:04",
+      "title": "삼성전자·SK하이닉스, 중국 빅테크의 구매 축소 압박…메모리 장기계약 시험대",
+      "source": "제민일보",
+      "tag": "글로벌",
       "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWNqejVXT0dqWVR1WlVJTE8xVWFjSnJSbzB2OVpDWXVROXpKWTNYZnNWRkJsYm9uU0JadXNtYzVxTTRNUmMzUFZuS1RMeTVMWnhBVlh5NmJ0Z0RtbmZBcHMyUDhaTFJvalJPRllNNVNkYndwYmN0ZjhxYlViNEVPbQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00anRCVnRBNmRKTV9wQnQ1cFRUeUdDUXFDNlZCNFhPemR3UHhRd0s4SGt1dV9mc212UHVnaGxsaGxpd1VTYjFtVms0NVFBWTluTG1ObGZnUjMzV2gwVnhhLU9OSC1fOE0?oc=5",
       "relatedNews": []
     }
   ],
