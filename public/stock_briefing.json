@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02 11:48",
-  "date": "2027-01-02",
-  "autoSummary": "2027년 01월 02일 주요 경제 뉴스 10건. 호재 3 · 리스크 1 · 중립 6",
+  "updatedAt": "2027-01-03 03:56",
+  "date": "2027-01-03",
+  "autoSummary": "2027년 01월 03일 주요 경제 뉴스 10건. 호재 4 · 리스크 1 · 중립 5",
   "trendNote": "'[코스피·코스닥 전 거래일(30일) 주요공시]' 이슈가 2026-12-31부터 이어지고 있습니다 (관련 과거 기사 2건 확인).",
   "news": [
     {
-      "time": "11:48",
+      "time": "03:56",
       "title": "[코스피·코스닥 전 거래일(30일) 주요공시]",
       "source": "연합뉴스",
       "tag": "기업",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "time": "11:48",
+      "time": "03:56",
       "title": "올해 최고의 주식은···코스피는 ‘가온전선’·코스닥은 ‘대한광통신’",
       "source": "시사저널e",
       "tag": "시장",
@@ -39,11 +39,17 @@
           "date": "2027-01-01",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FQzdULVpQS1hVZWhkSW93UEtsZ0ZaOGdZZFZpSG9LdDZnRk5CTTdBVVZOMTM0MzdFcHFuV1l2cDlrc014MWpjd0ctSkR3VHUyMk04S2FtU3hqa0Y1LWxSb3J3ZV9pTzRFSUZaUzNER3pXZ9IBdkFVX3lxTE4wSUk2Z2t0MUdhb1JaalN5d3lBNUtPN005eEFXOENLZlVORzcyQ0hLSnZfQVFrWUYxTTg1UUFWN1o2NFVQNkptbTc4SGNvTGgtVXdPWDBZLUFIVEg5RzQwX2UwMHJvTFRZNlJjU0FsYlJVTFEyVFE?oc=5",
           "score": 1.0
+        },
+        {
+          "title": "올해 최고의 주식은···코스피는 ‘가온전선’·코스닥은 ‘대한광통신’",
+          "date": "2027-01-02",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FQzdULVpQS1hVZWhkSW93UEtsZ0ZaOGdZZFZpSG9LdDZnRk5CTTdBVVZOMTM0MzdFcHFuV1l2cDlrc014MWpjd0ctSkR3VHUyMk04S2FtU3hqa0Y1LWxSb3J3ZV9pTzRFSUZaUzNER3pXZ9IBdkFVX3lxTE4wSUk2Z2t0MUdhb1JaalN5d3lBNUtPN005eEFXOENLZlVORzcyQ0hLSnZfQVFrWUYxTTg1UUFWN1o2NFVQNkptbTc4SGNvTGgtVXdPWDBZLUFIVEg5RzQwX2UwMHJvTFRZNlJjU0FsYlJVTFEyVFE?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "11:48",
+      "time": "03:56",
       "title": "마지막 거래일⋯코스피·코스닥 희비",
       "source": "일요시사",
       "tag": "시장",
@@ -65,7 +71,7 @@
       ]
     },
     {
-      "time": "11:48",
+      "time": "03:56",
       "title": "반도체 부진 속 코스피↓ 코스닥↑",
       "source": "KB Think",
       "tag": "시장",
@@ -87,25 +93,7 @@
       ]
     },
     {
-      "time": "11:48",
-      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-      "source": "한국경제",
-      "tag": "정책",
-      "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "11:48",
-      "title": "[2027 전망(중)] 세계 경제, 고금리의 역습⋯한국 경제의 성장 질주는 가능한가",
-      "source": "포커스온경제",
-      "tag": "정책",
-      "impact": "호재",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00Z0lMaHliMDBiSGtUWGh6Z2ZIdzVkRHlDYjF3RXlwZ3RKQU5ZTWlFWWdMOHdXNlQtc0dVM2U1eWUyc2Z5TDFiSFh3cHFRNDQ1dG5TUW1qbkVnelZVYzRvcg?oc=5",
-      "relatedNews": []
-    },
-    {
-      "time": "11:48",
+      "time": "03:56",
       "title": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
       "source": "한국경제",
       "tag": "정책",
@@ -117,11 +105,17 @@
           "date": "2027-01-01",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
           "score": 1.0
+        },
+        {
+          "title": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
+          "date": "2027-01-02",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
+          "score": 1.0
         }
       ]
     },
     {
-      "time": "11:48",
+      "time": "03:56",
       "title": "[2026년 한국 경제 뒤흔든 7대 사건] 기준금리 인하 멈춘 한은, 하반기 세 차례 인상 '3.25%'",
       "source": "신아일보",
       "tag": "정책",
@@ -133,32 +127,69 @@
           "date": "2026-12-31",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1VjNFJNZVE3RnZ2RVZfNUJDVGpVNTFhaVVwRTFHaUFRbi16YlNsQi1RdGtCczdNQVZRM1FhbUFRSElLUDVOc0tsVnozRUU3a3BRWjZXU2pLZk10MWZ3eFZES2pmQ0x3cWs0ZTI5cEc?oc=5",
           "score": 1.0
-        }
-      ]
-    },
-    {
-      "time": "11:48",
-      "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
-      "source": "매일경제",
-      "tag": "시장",
-      "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YZDRYNE5seEpidnl1R1dkVGNLdExfUDhsa3FfQzR5Qkhvc0JLek9OdlBhc1dVc1YwNEdwbzVfTXZaMHBXczNYcTBSRDc5RWl0bWc?oc=5",
-      "relatedNews": [
+        },
         {
-          "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
-          "date": "2026-12-31",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ka2pEX3hYVDFHQmtRZmhHZDBGU0pvSU40RXFJbW9FRUl0M2pfek9xS25xbzRBaW5GRE9wR01iempYd3NrblVtakd5ZGpaVHJsQ3c?oc=5",
+          "title": "[2026년 한국 경제 뒤흔든 7대 사건] 기준금리 인하 멈춘 한은, 하반기 세 차례 인상 '3.25%'",
+          "date": "2027-01-02",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1VjNFJNZVE3RnZ2RVZfNUJDVGpVNTFhaVVwRTFHaUFRbi16YlNsQi1RdGtCczdNQVZRM1FhbUFRSElLUDVOc0tsVnozRUU3a3BRWjZXU2pLZk10MWZ3eFZES2pmQ0x3cWs0ZTI5cEc?oc=5",
           "score": 1.0
         }
       ]
     },
     {
-      "time": "11:48",
-      "title": "삼전닉스에 물린 개미…외국인은 고점 전에 팔았다",
-      "source": "이데일리",
+      "time": "03:56",
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "source": "한국경제",
+      "tag": "정책",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
+      "relatedNews": [
+        {
+          "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+          "date": "2027-01-02",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "time": "03:56",
+      "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+      "source": "한국경제",
+      "tag": "정책",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpczlTSHNXZ0t4OTdXblBSMDdnVmNMSERJWWVsaFpMY1lmYVpTZ2hSanJBcU13czJET0lpbFI0RmpCOXB3WjVnbWV5TFlPd2M1MG4zRTE4VWJuZw?oc=5",
+      "relatedNews": [
+        {
+          "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpczlTSHNXZ0t4OTdXblBSMDdnVmNMSERJWWVsaFpMY1lmYVpTZ2hSanJBcU13czJET0lpbFI0RmpCOXB3WjVnbWV5TFlPd2M1MG4zRTE4VWJuZw?oc=5",
+          "score": 1.0
+        },
+        {
+          "title": "美 금리 인상에도 워시 발언에 낙폭 만회…반도체지수 3.29%↑ [뉴욕증시 브리핑]",
+          "date": "2026-12-11",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUDJZQlcyQmltc20xT2VpTFEyWTNqeHJoc2RmSW9yVzI0S192ZjJfOWt2cWxST2Q4X2lpYlJRNnB5ODQwQ0lTLWtvNUNWM0N2QzZzNTU3RnUwUQ?oc=5",
+          "score": 0.387
+        }
+      ]
+    },
+    {
+      "time": "03:56",
+      "title": "새해 삼성닉스 반등 온다?…물린 개미들 주목할 분석 나왔다",
+      "source": "경기일보",
+      "tag": "기업",
+      "impact": "호재",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yVVc3TnljNk5yZEpKNUg5bXdrdEE1R1RDWFhQOFhlQW41VmxWc2lXdzNPZE5TUjZmeWFRS2E5SWlQYjlla3k1MTlkZDk3RTJjM3k0YktCYTUtUlU?oc=5",
+      "relatedNews": []
+    },
+    {
+      "time": "03:56",
+      "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
+      "source": "연합뉴스",
       "tag": "시장",
       "impact": "중립",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1M3TnhCaVhrRzNmRVlxRkJBMnRVQWhnLUxQZ3ZreG9LaktYdHQ3UWJwa3p5VHNoY1pmZDI5c2pueUlwb1FidC00R0tieDZsTkt2TjFmaVE1WGhNc01OY0Nfc2tGX19YOUtONEI4MlpNbE90MGJHR2dKTi1sY09CZg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyRm1qeTV0eFJuOHZmY3ExSVg5MDRUME9uUU9scFU5a21sMDBYeTVzX2ZWdEJRTzViX2pnblZ1cTJ1MlZyX3RtY0QxUHg2S0hCdDdTdU5kSGExU3PSAWBBVV95cUxQRHl5cENkUU5WSG54WVZVWnJxdnlVbFUzbnJEbDlVRXEwZEdlVlJXRGVlMVRaVEIwVW9RLUwzcHVsNTRpSUFhdUlWMl82YVZsQnpXeGFCUGpuZTZoRkk3WWY?oc=5",
       "relatedNews": []
     }
   ],
